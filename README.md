@@ -8,6 +8,8 @@ My current focus is on building reliable, scalable software using **TypeScript, 
 
 ---
 
+🌐 **Portfolio:** [devangwp.com](https://devangwp.com) · case studies, writing and how I build
+
 ## 🚀 About Me
 
 - 🎓 B.Tech in Computer Science & Engineering - CHARUSAT, 2025
