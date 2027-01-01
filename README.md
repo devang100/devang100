@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Devang Patel
 
-### Software Engineer | Full-Stack Developer
+### WordPress & Next.js Developer
 
 I'm a Computer Science graduate from **CHARUSAT University** with professional experience building and maintaining production web applications.
 
